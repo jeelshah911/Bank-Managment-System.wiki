@@ -54,7 +54,7 @@ The tabs at the top switch between user profiles and campsite owner profiles.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="AdminDeleteProfile" src="https://github.com/user-attachments/assets/5ff16e1b-7509-4a9d-a9b6-413fe7f74aa5" />
+<img width="280" alt="AdminDeleteProfile" src="https://github.com/user-attachments/assets/5ff16e1b-7509-4a9d-a9b6-413fe7f74aa5" />
 </td>
 <td valign="top">
 After selecting the delete button beside a user, or campsite owner who has violated the policies, they will be given a warning message for deletion.
@@ -71,7 +71,7 @@ Back cancels and returns to the list; Confirm permanently deletes the profile.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="AdminCampsitesScreen" src="https://github.com/user-attachments/assets/d23a3a59-436b-483b-a0a9-bd7163c5b2e3" />
+<img width="280" alt="AdminCampsitesScreen" src="https://github.com/user-attachments/assets/d23a3a59-436b-483b-a0a9-bd7163c5b2e3" />
 </td>
 <td valign="top">
 Admin can browse the current listings, where they can search by location and filter by date/occupancy. They can view the details of the listing or choose to delete the listing. They can also choose to browse by images.
@@ -106,7 +106,7 @@ Back cancels and returns to the list; Confirm permanently deletes the listing.
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="AdminImagesScreen" src="https://github.com/user-attachments/assets/84336a9f-9b52-4d1e-b277-faeb0fd52a88" />
+<img width="280" alt="AdminImagesScreen" src="https://github.com/user-attachments/assets/84336a9f-9b52-4d1e-b277-faeb0fd52a88" />
 </td>
 <td valign="top">
 Since a listing may have multiple images, admin can choose to browse by image to simply remove the image as opposed to the whole campsite listing. Can search by location info and filter by dates/occupancy.
@@ -123,7 +123,7 @@ Each image has a "Remove Image" button that deletes only that photo, not the lis
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="AdminNotifLogsScreen" src="https://github.com/user-attachments/assets/3188f4e3-ccac-44ec-885c-a8607d3c7495" />
+<img width="280" alt="AdminNotifLogsScreen" src="https://github.com/user-attachments/assets/3188f4e3-ccac-44ec-885c-a8607d3c7495" />
 </td>
 <td valign="top">
 Admin can view a log of all notifications sent to users. They can search for notifications and filter by date. Notifications show timestamp, who sent (System or Campsite Owner name), who received the notification, and the contents of the notification. Clicking on sender/recipient takes admin to their profile.
@@ -138,7 +138,7 @@ Admin can view a log of all notifications sent to users. They can search for not
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="AdminMessageLogsScreen" src="https://github.com/user-attachments/assets/407bb48e-42d5-4470-b4dd-cbdfd8b3c48f" />
+<img width="280" alt="AdminMessageLogsScreen" src="https://github.com/user-attachments/assets/407bb48e-42d5-4470-b4dd-cbdfd8b3c48f" />
 </td>
 <td valign="top">
 Admin can browse messages sent from campsite owner to entrants who reserved their campsite. They can view the timestamp, the owner who sent the message, the recipient, and the message contents. They can also search by message and filter by date. Clicking recipient/owner name takes admin to their profile.
