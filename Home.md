@@ -36,7 +36,7 @@ User can search for campsites by location, available dates, and occupancy. The r
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="1483" alt="UserCampsiteDetailsScreen" src="https://github.com/user-attachments/assets/f9801aca-ab02-403f-aa9d-f4fecf693f7f" />
+<img width="280" alt="UserCampsiteDetailsScreen" src="https://github.com/user-attachments/assets/f9801aca-ab02-403f-aa9d-f4fecf693f7f" />
 </td>
 <td valign="top">
 User can view all the details of a campsite. This includes the name, location, occupancy, owner, description, tags, date, and extra photos. They can also select the specific lottery they wish to join that the campsite is a part of.
@@ -81,7 +81,7 @@ The user can view all their active and past campsite reservations. They can filt
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="UserRateCampsiteScreen" src="https://github.com/user-attachments/assets/5b6e4e9a-14fa-4a26-938b-6f7b056807f0" />
+<img width="280" alt="UserRateCampsiteScreen" src="https://github.com/user-attachments/assets/5b6e4e9a-14fa-4a26-938b-6f7b056807f0" />
 </td>
 <td valign="top">
 The user can rate and review a campsite after completing their stay.
