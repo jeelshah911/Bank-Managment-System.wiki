@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="UserProfileScreen" src="https://github.com/user-attachments/assets/c8ce50b3-8f20-4397-84c5-83a4b5ce4de2" />
+<img width="280" alt="UserProfileScreen" src="https://github.com/user-attachments/assets/c8ce50b3-8f20-4397-84c5-83a4b5ce4de2" />
 </td>
 <td valign="top">
 User can view their profile information, and edit their profile picture, name, username, email address, and phone number, and delete their profile. They can also turn on/off notifications and view Policies & Guidelines.
@@ -18,7 +18,7 @@ User can view their profile information, and edit their profile picture, name, u
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="812" alt="UserSearchScreen" src="https://github.com/user-attachments/assets/eb5a8450-499b-42e5-8d61-e34e87b075ad" />
+<img width="280" height="812" alt="UserSearchScreen" src="https://github.com/user-attachments/assets/eb5a8450-499b-42e5-8d61-e34e87b075ad" />
 </td>
 <td valign="top">
 
