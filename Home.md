@@ -2,8 +2,7 @@
 
 <table>
 <tr>
-<td wi
-dth="300" valign="top">
+<td width="300" valign="top">
 <img width="280" alt="AdminHomeScreen" src="https://github.com/user-attachments/assets/948b03df-372b-4b39-9165-59caa335f0ff" />
 </td>
 <td valign="top">
