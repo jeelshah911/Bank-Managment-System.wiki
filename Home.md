@@ -219,7 +219,7 @@ Campsite owners upload the geocode of their campsite location, and when user/own
 </tr>
 </table>
 
-#User UI
+# User UI
 
 ## User Profile Screen
 
@@ -393,7 +393,7 @@ User can browse messages sent by campsite owners and view won and lost lotteries
 </tr>
 </table>
 
-#Admin UI
+# Admin UI
 
 ## Admin Home Screen
 
