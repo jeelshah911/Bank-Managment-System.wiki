@@ -11,7 +11,6 @@ Admin accounts' main screen, where they navigate to managing campsites, profiles
 <br><br>
 Choosing User or Campsite Owner under Impersonate switches the admin into that account's view.
 <br><br>
-<b>User Stories:</b> PASTE-STORIES-HERE
 </td>
 </tr>
 </table>
