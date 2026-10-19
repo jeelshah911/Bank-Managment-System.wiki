@@ -1,3 +1,339 @@
+## Storyboard: Winning and Booking a Campsite
+
+<table>
+<tr>
+<td align="center" valign="top" width="200"><img width="180" alt="Search" src="SEARCH-URL" /><br><b>1. Search</b><br>Entrant searches by location, dates, and occupancy.</td>
+<td align="center" valign="top" width="200"><img width="180" alt="Details" src="DETAILS-URL" /><br><b>2. Details</b><br>Entrant reviews the campsite and taps Join lottery.</td>
+<td align="center" valign="top" width="200"><img width="180" alt="Lotteries" src="LOTTERIES-URL" /><br><b>3. Lotteries</b><br>After the draw, a won lottery shows a Claim button.</td>
+<td align="center" valign="top" width="200"><img width="180" alt="Booking" src="BOOKING-URL" /><br><b>4. Book</b><br>Entrant picks dates and books.</td>
+<td align="center" valign="top" width="200"><img width="180" alt="Confirmation" src="CONFIRMATION-URL" /><br><b>5. Confirmation</b><br>Entrant gets a notification and can download the CSV.</td>
+</tr>
+</table>
+Things to fix first
+Re-add the User Lottery Waitlist Screen. It’s missing from the page you pasted. Use the block I gave you earlier.
+Check the US 03.xx numbers on the Entrant screens. I attached US 03.08.01 and US 03.12.01 as a guess. If they’re admin stories, move them to the Admin section.
+Rename the alt text UserLotteriesScreen (1) to UserReservationsScreen.
+Add # Owner UI, # Entrant UI, and # Admin UI headings to split the page, and move the Map Screen under whichever it supports.
+
+If you paste the Admin screens, I’ll format them with key elements too.
+
+ok for the mockup give me th whole code i can paste to the text box
+
+Here is the full page. Replace everything in the Page content box with it. All your existing image URLs are already in place. Anything marked PASTE-...-URL is an image you still need to upload.
+
+# Part 2: UI Mockups and Storyboard Sequences
+
+**Contents:** [Owner UI](#owner-ui) · [Entrant UI](#entrant-ui) · [Admin UI](#admin-ui) · [Major Dialogs](#major-dialogs) · [Storyboard](#storyboard-winning-and-booking-a-campsite)
+
+---
+
+# Owner UI
+
+## Owner Sign Up
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Sign Up screen" src="https://github.com/user-attachments/assets/e5caba24-8ec6-4e67-858a-337321af7cfd" />
+</td>
+<td valign="top">
+If the device is not recognized, the owner is prompted to sign up. This collects their name, campsite name, email address and phone number.
+<br><br>
+Because they are recognized by their device, they don't need a password. The username is only for display purposes.
+<br><br>
+Clicking "here" takes them to the user account creation page.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Input fields: name, campsite name, email address, phone number</li>
+<li>Sign up button: creates the owner account for this device</li>
+<li>"here" link: opens the user (entrant) account creation page</li>
+</ol>
+</td>
+</tr>
+</table>
+
+## Owner Home Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Home Screen" src="https://github.com/user-attachments/assets/2e5e94a8-381d-40c7-b008-20d35bb49290" />
+</td>
+<td valign="top">
+From the home screen, campsite owners can manage their lotteries and current campsite listings, create new campsite listings, and view their notification history.
+<br><br>
+They do not need to manage their profile, so their profile button reveals their account info.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Listings button: opens the Owner Listings screen</li>
+<li>Lotteries button: opens the Owner Lotteries List</li>
+<li>Notification history button: opens the Owner Notification History</li>
+<li>Profile button: shows the owner's account info (read-only)</li>
+</ol>
+</td>
+</tr>
+</table>
+
+## Owner Listings Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Listings Screen" src="https://github.com/user-attachments/assets/c35fa9ce-ea85-4f9d-beb2-16a2059b437e" />
+</td>
+<td valign="top">
+The owner can view a list of their registered campsites. They can view the details for each campsite, edit its info, or access its unique QR code.
+<br><br>
+They also have the option to register a new campsite.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Campsite cards: one card per registered campsite</li>
+<li>Details button: opens Owner Campsite Details</li>
+<li>Edit button: edit the campsite's info</li>
+<li>QR code button: opens the campsite's unique QR code dialog</li>
+<li>Register new campsite button: opens the registration form</li>
+</ol>
+<b>User stories:</b> US 02.01.01, US 02.02.01
+</td>
+</tr>
+</table>
+
+## Owner Register Campsite
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Register Campsite" src="https://github.com/user-attachments/assets/51bc32f8-f162-44f0-b76f-fe5485a9611c" />
+</td>
+<td valign="top">
+The owner can register a new campsite. They can upload photos and enter basic information (site name, location, and max occupancy).
+<br><br>
+They can also write campsite descriptions and mandatory rules/policies, add tags, and pin the exact location on an interactive map.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Photo upload: add campsite photos</li>
+<li>Basic info fields: site name, location, max occupancy</li>
+<li>Description and rules/policies: free-text fields</li>
+<li>Tags: describe amenities and activities</li>
+<li>Map pin: set the exact location (see Map Screen)</li>
+<li>Save button: registers the campsite</li>
+</ol>
+<b>User stories:</b> US 02.01.01, US 02.01.02, US 02.11.01
+</td>
+</tr>
+</table>
+
+## Owner Campsite Details
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Campsite Details" src="https://github.com/user-attachments/assets/4785482b-c33f-4b4a-b374-a8c059d24b9d" />
+</td>
+<td valign="top">
+The owner can view details for a specific registered campsite, including its location, occupancy limits, description, and an interactive availability calendar showing reserved vs. unbooked dates.
+<br><br>
+It also lists active reservations (e.g., guest names, dates, and group sizes), providing access to manage, message, or reject bookings.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Campsite info: location, occupancy limit, description</li>
+<li>Availability calendar: reserved vs. unbooked dates</li>
+<li>Active reservations list: guest name, dates, group size</li>
+<li>Manage / message / reject actions: open Reservation Details</li>
+</ol>
+<b>User stories:</b> US 02.01.04, US 02.06.01
+</td>
+</tr>
+</table>
+
+## Owner Lotteries List
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Lotteries List" src="https://github.com/user-attachments/assets/8700be0a-65d4-4203-af2c-05e43a005bd1" />
+</td>
+<td valign="top">
+The owner can view and manage all their campsite lottery events, filtered by status (Active, Completed, Cancelled).
+<br><br>
+Each lottery card displays registration dates, booking windows, winner rules, and entrant counts, with options to view the list of entrants, edit the details of the lottery draw, or create a new lottery event.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Status filter (Active, Completed, Cancelled): filters the lottery events</li>
+<li>Lottery card: registration dates, booking window, winner rules, entrant count</li>
+<li>View entrants button: opens the Owner Lottery Waitlist</li>
+<li>Edit button: opens Edit Lottery Draw Details</li>
+<li>Create lottery button: opens Lottery Creation</li>
+</ol>
+<b>User stories:</b> US 02.07.01, US 02.07.02, US 02.07.03
+</td>
+</tr>
+</table>
+
+## Owner Lottery Creation
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Lottery Creation" src="https://github.com/user-attachments/assets/c30f0432-4f49-40bc-ad61-57efc08225e4" />
+</td>
+<td valign="top">
+The owner can set up a new lottery event for one or multiple campsites. They can select target campsites, configure lottery start and end dates, and define registration/booking time windows.
+<br><br>
+They can also set quotas, including the total number of winners to draw and an optional waitlist capacity cap.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Campsite selector: choose one or multiple target campsites</li>
+<li>Date fields: lottery start/end, registration and booking windows</li>
+<li>Winner quota: total number of winners to draw</li>
+<li>Waitlist cap (optional): maximum waitlist size</li>
+<li>Create button: saves the lottery event</li>
+</ol>
+<b>User stories:</b> US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07
+</td>
+</tr>
+</table>
+
+## Owner Edit Lottery Draw Details
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Edit Lottery Draw Details" src="https://github.com/user-attachments/assets/c5c1aa18-7792-44e1-bd19-e840993bda9d" />
+</td>
+<td valign="top">
+The owner can modify the details of an existing lottery. They can update the lottery title, registration window, stay dates, winner quotas, and waitlist cap.
+<br><br>
+They can also cancel the lottery draw.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Editable fields: title, registration window, stay dates, winner quota, waitlist cap</li>
+<li>Save changes button: applies the edits</li>
+<li>Cancel lottery draw button: opens the cancel confirmation dialog</li>
+</ol>
+<b>User stories:</b> US 02.04.06
+</td>
+</tr>
+</table>
+
+## Owner Reservation Details
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Reservation Details" src="https://github.com/user-attachments/assets/0abd2f3a-a82b-4e07-bd79-336bfb0d0ae4" />
+</td>
+<td valign="top">
+The owner can view information for a specific guest's booking, including campsite details, guest contact info (email, phone), guest count, and booked dates.
+<br><br>
+From this screen, the owner can directly message the reserving guest or reject the reservation if needed.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Booking info: campsite, booked dates, guest count</li>
+<li>Guest contact info: email and phone</li>
+<li>Message guest button: sends a message to the guest</li>
+<li>Reject reservation button: opens the reject confirmation dialog</li>
+</ol>
+<b>User stories:</b> US 02.08.01, US 02.12.01
+</td>
+</tr>
+</table>
+
+## Owner Send Notification
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Send Notification" src="https://github.com/user-attachments/assets/f9a7b332-024e-4cd6-b268-9564fac80f47" />
+</td>
+<td valign="top">
+The owner can send broadcast push notifications to all entrants on a lottery waitlist for a specific campsite event.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Recipient / event selector: which waitlist receives the message</li>
+<li>Message field: the notification text</li>
+<li>Send button: broadcasts to everyone on the waitlist</li>
+</ol>
+<b>User stories:</b> US 02.10.01
+</td>
+</tr>
+</table>
+
+## Owner Notification History
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Notification History" src="https://github.com/user-attachments/assets/987707ae-b8e0-4613-aa56-175fefe34c18" />
+</td>
+<td valign="top">
+The owner can view a complete log of all notifications previously sent to waitlisted entrants or confirmed guests, including automatic notifications sent during draw events.
+<br><br>
+Each entry displays the target audience, timestamp, and message summary.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Log entry: target audience, timestamp, message summary</li>
+<li>Automatic entries: notifications sent by the system during draw events</li>
+</ol>
+<b>User stories:</b> US 02.10.02, US 02.05.01
+</td>
+</tr>
+</table>
+
+## Owner Lottery Waitlist
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Owner Lottery Waitlist" src="https://github.com/user-attachments/assets/5a8e6fea-83b9-432b-85d9-84975ef40d53" />
+</td>
+<td valign="top">
+The owner can view the complete list of entrants on the waitlist and send a notification to all of them.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Entrant list: everyone on the waitlist, in order</li>
+<li>Notify all button: opens Send Notification for this waitlist</li>
+</ol>
+<b>User stories:</b> US 02.09.01
+</td>
+</tr>
+</table>
+
+## Map Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Map" src="https://github.com/user-attachments/assets/e666423a-f640-49a2-af24-892b10c8b5df" />
+</td>
+<td valign="top">
+Campsite owners upload the geocode of their campsite location, and when user/owner clicks the location of the campsite, it will present them with the location on a map.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Map view: shows the campsite's location</li>
+<li>Location pin: the exact geocode set by the owner</li>
+</ol>
+</td>
+</tr>
+</table>
+
+---
+
+# Entrant UI
+
 ## User Profile Screen
 
 <table>
@@ -8,6 +344,14 @@
 <td valign="top">
 User can view their profile information, and edit their profile picture, name, username, email address, and phone number, and delete their profile. They can also turn on/off notifications and view Policies & Guidelines.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Edit Profile Picture button: change the avatar</li>
+<li>Profile information rows: name, username, email, phone, each with a pencil icon to edit</li>
+<li>Notifications toggle: turn notifications on or off</li>
+<li>Delete Profile button: opens the delete confirmation dialog</li>
+<li>Policies & Guidelines link: opens the policies page</li>
+</ol>
 <b>User Stories:</b> US 01.07.03, US 01.08.01, US 01.10.01, US 01.11.01
 </td>
 </tr>
@@ -21,15 +365,19 @@ User can view their profile information, and edit their profile picture, name, u
 <img width="280" alt="UserSearchScreen" src="https://github.com/user-attachments/assets/eb5a8450-499b-42e5-8d61-e34e87b075ad" />
 </td>
 <td valign="top">
-
-
 User can search for campsites by location, available dates, and occupancy. The resulting listing gives a summary of the campsite (name, location, rating, occupancy) and includes a photo. They can click on the resulting listings to view more details and to see lotteries associated with that campsite.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Search bar: filter campsites by location</li>
+<li>Dates and Occupancy filters: narrow by availability and group size</li>
+<li>Campsite card: photo, name, location, rating, max guests</li>
+<li>Details button: opens the Campsite Details screen</li>
+</ol>
 <b>User Stories:</b> US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04
 </td>
 </tr>
 </table>
-
 
 ## User Campsite Details
 
@@ -41,7 +389,38 @@ User can search for campsites by location, available dates, and occupancy. The r
 <td valign="top">
 User can view all the details of a campsite. This includes the name, location, occupancy, owner, description, tags, date, and extra photos. They can also select the specific lottery they wish to join that the campsite is a part of.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Header: name, address, max occupancy, owner</li>
+<li>Description and tags: what the campsite offers</li>
+<li>Lottery list: select which lottery to join (radio selection)</li>
+<li>Photo carousel: extra campsite photos</li>
+<li>Availability calendar: green = available, grey = unavailable</li>
+<li>Join lottery button: enters the selected lottery</li>
+</ol>
 <b>User Stories:</b> US 01.01.05, US 01.01.06, US 01.02.01
+</td>
+</tr>
+</table>
+
+## User Lottery Waitlist Screen
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="UserLotteryWaitlistScreen" src="PASTE-LOTTERY-WAITLIST-URL" />
+</td>
+<td valign="top">
+User can view the details of the listing, which includes the lottery duration, summary info of the location, and the waitlist. There is a button for the user to leave the waitlist.
+<br><br>
+<b>Key elements:</b>
+<ol>
+<li>Lottery selection banner: time left until the draw</li>
+<li>Campsite summary card: name, location, booking stay dates</li>
+<li>Waitlist: entrants in order, with the user's own row highlighted</li>
+<li>Leave waiting list button: opens the leave confirmation dialog</li>
+</ol>
+<b>User Stories:</b> US 01.02.01, US 01.02.02
 </td>
 </tr>
 </table>
@@ -56,6 +435,15 @@ User can view all the details of a campsite. This includes the name, location, o
 <td valign="top">
 User can view the active lotteries that they are a part of. If a lottery is over, it will be grayed out. They can view the waitlist and details of the lottery by clicking View Waitlist. Lotteries that they have won will have a "Claim" button to claim the campsite and dates that they want.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Lotteries / Reservations tabs: switch between the two views</li>
+<li>Status chips (All, Unclaimed, Ongoing, Past): filter the list</li>
+<li>Lottery card: photo, name, location, status badge</li>
+<li>Claim button: shown only on won lotteries, starts booking</li>
+<li>View Waitlist button: opens the lottery waitlist</li>
+<li>Greyed-out card: the lottery is over</li>
+</ol>
 <b>User Stories:</b> US 03.12.01
 </td>
 </tr>
@@ -66,11 +454,19 @@ User can view the active lotteries that they are a part of. If a lottery is over
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280" alt="UserLotteriesScreen (1)" src="https://github.com/user-attachments/assets/7ec82c11-4559-4789-9ef3-eaa19604a957" />
+<img width="280" alt="UserReservationsScreen" src="https://github.com/user-attachments/assets/7ec82c11-4559-4789-9ef3-eaa19604a957" />
 </td>
 <td valign="top">
 The user can view all their active and past campsite reservations. They can filter bookings by status (Reserved, Past), view reservation details and also leave a rating and review for the past reservation. They can also cancel an active reservation.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Status chips (All, Reserved, Past): filter reservations</li>
+<li>Reservation card: photo, name, location, rating, max guests, status</li>
+<li>View button: opens reservation details</li>
+<li>Cancel Reservation button: opens the cancel confirmation dialog</li>
+<li>Leave a review! button: on past reservations, opens the Ratings screen</li>
+</ol>
 <b>User Stories:</b> US 01.06.01, US 01.06.02, US 01.07.01
 </td>
 </tr>
@@ -86,11 +482,16 @@ The user can view all their active and past campsite reservations. They can filt
 <td valign="top">
 The user can rate and review a campsite after completing their stay.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Campsite summary: name, address, description, photos</li>
+<li>Star rating (1 to 5): the user's score</li>
+<li>Submit button: saves the rating</li>
+</ol>
 <b>User Stories:</b> US 01.13.01
 </td>
 </tr>
 </table>
-
 
 ## User Won Selection Screen
 
@@ -102,6 +503,12 @@ The user can rate and review a campsite after completing their stay.
 <td valign="top">
 Once user has won a lottery and clicks "Claim" on their lotteries page, they can select which campsite from the lottery they wish to choose (if it was a multi-campsite lottery).
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Lottery dates banner: fixed dates shared by all campsites</li>
+<li>Campsite cards: choose one; the selected card is highlighted</li>
+<li>Book Campsite button: continues to the booking screen</li>
+</ol>
 <b>User Stories:</b> US 01.04.02
 </td>
 </tr>
@@ -117,6 +524,13 @@ Once user has won a lottery and clicks "Claim" on their lotteries page, they can
 <td valign="top">
 Once user receives notification or clicks on the won listing, they will be taken to this page to book the dates, or decline the offer. Once booked or declined they will receive a notification.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Campsite details: name, address, occupancy, owner, tags, photos</li>
+<li>Available spots calendar: pick the dates to book</li>
+<li>Book button: confirms the reservation</li>
+<li>Decline Offer button: gives up the win (opens a confirmation dialog)</li>
+</ol>
 <b>User Stories:</b> US 01.04.01, US 01.04.03, US 01.05.01
 </td>
 </tr>
@@ -127,11 +541,16 @@ Once user receives notification or clicks on the won listing, they will be taken
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="375" height="846" alt="reservation confirmation" src="https://github.com/user-attachments/assets/1b7bfd12-d991-4104-a06e-677344aa45a0" />
+<img width="280" alt="reservation confirmation" src="https://github.com/user-attachments/assets/1b7bfd12-d991-4104-a06e-677344aa45a0" />
 </td>
 <td valign="top">
 User gets a notification that they have successfully confirmed a reservation and have the option to download the CSV version of the confirmation.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>"Reservation booked" banner: confirms the stay</li>
+<li>Download reservation CSV button: saves the confirmation</li>
+</ol>
 <b>User Stories:</b> US 01.05.01, US 01.05.02
 </td>
 </tr>
@@ -142,7 +561,7 @@ User gets a notification that they have successfully confirmed a reservation and
 <table>
 <tr>
 <td width="300" valign="top">
-<img width="280"  alt="UserLockScreenNotification" src="https://github.com/user-attachments/assets/c3519bb5-1dd8-44b4-be47-b13f5d84c4ac" />
+<img width="280" alt="UserLockScreenNotification" src="https://github.com/user-attachments/assets/c3519bb5-1dd8-44b4-be47-b13f5d84c4ac" />
 </td>
 <td valign="top">
 User will receive notifications when they have:
@@ -152,6 +571,10 @@ User will receive notifications when they have:
 <li>Claimed reservation</li>
 <li>Canceled reservation</li>
 </ul>
+<b>Key elements:</b>
+<ol>
+<li>Lock-screen notification banner: tapping it opens the relevant screen in the app</li>
+</ol>
 <b>User Stories:</b> US 01.03.01, US 01.03.02, US 01.05.02, US 01.07.02
 </td>
 </tr>
@@ -167,7 +590,97 @@ User will receive notifications when they have:
 <td valign="top">
 User can browse messages sent by campsite owners and view won and lost lotteries and other notifications. They can also opt out of receiving notifications.
 <br><br>
+<b>Key elements:</b>
+<ol>
+<li>Notifications toggle: opt in or out of notifications</li>
+<li>Search bar: search the log</li>
+<li>Filter dropdown: limit logs by date range</li>
+<li>Log entry: title, timestamp, sender, recipient, message</li>
+</ol>
 <b>User Stories:</b> US 01.05.02, US 01.03.01, US 01.03.02, US 01.07.02, US 01.10.01
+</td>
+</tr>
+</table>
+
+---
+
+# Admin UI
+
+(Paste the Admin screens here using the same table format.)
+
+---
+
+# Major Dialogs
+
+<table>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Delete Profile dialog" src="PASTE-DELETE-PROFILE-URL" />
+</td>
+<td valign="top">
+<b>Delete Profile (Entrant)</b>
+<br>
+Opens from the Delete Profile button. Warns that deleting is permanent and asks the user to Confirm or Cancel.
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Leave Waitlist dialog" src="PASTE-LEAVE-WAITLIST-URL" />
+</td>
+<td valign="top">
+<b>Leave Waitlist (Entrant)</b>
+<br>
+Opens from the Leave waiting list button. Confirms the user wants to give up their spot.
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Cancel Reservation dialog" src="PASTE-CANCEL-RESERVATION-URL" />
+</td>
+<td valign="top">
+<b>Cancel Reservation (Entrant)</b>
+<br>
+Opens from the Cancel Reservation button. Confirms cancellation of an active reservation.
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Decline Offer dialog" src="PASTE-DECLINE-OFFER-URL" />
+</td>
+<td valign="top">
+<b>Decline Offer (Entrant)</b>
+<br>
+Opens from the Decline Offer button. Confirms the user is giving up their lottery win.
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Campsite QR code dialog" src="PASTE-QR-CODE-URL" />
+</td>
+<td valign="top">
+<b>Campsite QR Code (Owner)</b>
+<br>
+Opens from the QR code button on the Listings screen. Shows the campsite's unique QR code.
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Reject Reservation dialog" src="PASTE-REJECT-RESERVATION-URL" />
+</td>
+<td valign="top">
+<b>Reject Reservation (Owner)</b>
+<br>
+Opens from the Reject button on Reservation Details. Confirms rejecting the guest's booking.
+</td>
+</tr>
+<tr>
+<td width="300" valign="top">
+<img width="280" alt="Cancel Lottery dialog" src="PASTE-CANCEL-LOTTERY-URL" />
+</td>
+<td valign="top">
+<b>Cancel Lottery Draw (Owner)</b>
+<br>
+Opens from Edit Lottery Draw Details. Confirms cancelling the whole lottery.
 </td>
 </tr>
 </table>
