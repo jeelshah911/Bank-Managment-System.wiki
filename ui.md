@@ -1,0 +1,2 @@
+## Owner Viewing and Creating a Lottery (US 02.04.01, US 02.04.02 , US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.07)  
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/9bbf3497-b18b-4e77-a00b-23cb63181425" />
